@@ -1,0 +1,4 @@
+# file: C:\Users\jonat\iCloudDrive\Src\KiroTest\KiroTest\src\models\alert.py
+# hypothesis_version: 6.150.0
+
+['Alert', 'active', 'cleared', 'cleared_at', 'created_at', 'current_average', 'id', 'status', 'team_id', 'triggered_at', 'updated_at']

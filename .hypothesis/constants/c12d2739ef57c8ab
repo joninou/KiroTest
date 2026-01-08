@@ -1,0 +1,4 @@
+# file: C:\Users\jonat\iCloudDrive\Src\KiroTest\KiroTest\src\models\team_member.py
+# hypothesis_version: 6.150.0
+
+['@', 'TeamMember', 'created_at', 'email', 'id', 'is_active', 'joined_at', 'name', 'team_id', 'updated_at', 'user_id']

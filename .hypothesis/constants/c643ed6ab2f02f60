@@ -1,0 +1,4 @@
+# file: C:\Users\jonat\iCloudDrive\Src\KiroTest\KiroTest\src\models\mood_checkin.py
+# hypothesis_version: 6.150.0
+
+['MoodCheckIn', 'created_at', 'emoji', 'id', 'numeric_value', 'team_member_id', 'timestamp', 'updated_at']
